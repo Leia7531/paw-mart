@@ -32,9 +32,9 @@ The platform is designed to help customers browse pet supplies online and place 
 
 This repository contains the source code for an academic project. The original implementation targeted local use in Lebanon and supported cash-on-delivery orders. The code has been preserved for portfolio and educational reference; it has not been freshly installed, tested, or deployed as part of this repository preparation.
 
-## Documentation
+## Project Documentation
 
-The complete project documentation is available below:
+The complete project documentation, including the system analysiss, design, implementation, and project details, is available here:
 
 📄 [View / Download Paw Mart Documentation (PDF)](https://github.com/Leia7531/paw-mart/raw/refs/heads/main/docs/Documentation.pdf)
 
