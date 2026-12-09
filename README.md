@@ -4,9 +4,9 @@ Paw Mart is an academic e-commerce web application developed as a senior Compute
 
 The platform is designed to help customers browse pet supplies online and place orders. Guests can explore the shop, while registered customers can use shopping features. The project includes an administrative panel for managing catalog information and orders.
 
-### Features:
+## Features:
 
-## Customer-facing website
+### Customer-facing website
 - Browse pet products and view product details.
 - Search and filter products by category and pet species.
 - Register and sign in to a customer account.
@@ -15,12 +15,12 @@ The platform is designed to help customers browse pet supplies online and place 
 - View order history and invoices.
 - Access the Max customer-support chatbot, which uses predefined questions and responses.
 
-## Administration
+### Administration
 - Filament-based administration panel.
 - Manage products, categories, and species.
 - View customer orders and update order statuses.
 
-## Technology stack
+### Technology stack
 
 - **Backend:** PHP, Laravel 9
 - **Admin panel:** Filament 2
@@ -28,17 +28,17 @@ The platform is designed to help customers browse pet supplies online and place 
 - **Database:** MySQL
 - **Local development (original environment):** XAMPP and phpMyAdmin
 
-## Project context
+### Project context
 
 This repository contains the source code for an academic project. The original implementation targeted local use in Lebanon and supported cash-on-delivery orders. The code has been preserved for portfolio and educational reference; it has not been freshly installed, tested, or deployed as part of this repository preparation.
 
-## Project Documentation
+### Project Documentation
 
 The complete project documentation, including the system analysiss, design, implementation, and project details, is available here:
 
 📄 [View / Download Paw Mart Documentation (PDF)](https://github.com/Leia7531/paw-mart/raw/refs/heads/main/docs/Documentation.pdf)
 
-## Setup notes
+### Setup notes
 
 The project was developed with PHP 8.0 and Laravel 9. The following is a general Laravel setup outline; exact environment requirements may vary depending on the original local configuration.
 
@@ -54,7 +54,7 @@ The project was developed with PHP 8.0 and Laravel 9. The following is a general
 
 **Important:** No production credentials, real customer records, or original database dump should be committed. The project may require additional configuration to run successfully.
 
-## Contributors
+### Contributors
 
 - Leia Kanaan — Backend and Frontend development
 - Fatima Zrek — Project collaborator
