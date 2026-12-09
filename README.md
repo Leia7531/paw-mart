@@ -50,7 +50,7 @@ The project was developed with PHP 8.0 and Laravel 9. The following is a general
 
 ## Contributors
 
-- Leia Kanaan — Backend development
+- Leia Kanaan — Backend and Frontend development
 - Fatima Zrek — Project collaborator
 
 Academic project, Lebanese International University.
