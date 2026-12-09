@@ -4,7 +4,7 @@ Paw Mart is an academic e-commerce web application developed as a senior Compute
 
 The platform is designed to help customers browse pet supplies online and place orders. Guests can explore the shop, while registered customers can use shopping features. The project includes an administrative panel for managing catalog information and orders.
 
-## Features
+### Features:
 
 ## Customer-facing website
 - Browse pet products and view product details.
