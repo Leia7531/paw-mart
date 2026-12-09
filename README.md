@@ -6,7 +6,7 @@ The platform is designed to help customers browse pet supplies online and place 
 
 ## Features
 
-### Customer-facing website
+## Customer-facing website
 - Browse pet products and view product details.
 - Search and filter products by category and pet species.
 - Register and sign in to a customer account.
@@ -15,7 +15,7 @@ The platform is designed to help customers browse pet supplies online and place 
 - View order history and invoices.
 - Access the Max customer-support chatbot, which uses predefined questions and responses.
 
-### Administration
+## Administration
 - Filament-based administration panel.
 - Manage products, categories, and species.
 - View customer orders and update order statuses.
