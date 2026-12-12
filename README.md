@@ -92,8 +92,4 @@ Note: This repository preserves the original academic project source code. It ha
 
 Senior Project — Lebanese International University (LIU)
 
-Developed as part of the Bachelor of Science in Computer Science program.
-- Leia Kanaan — Backend and Frontend development
-- Fatima Zrek — Project collaborator
-
 Academic project, Lebanese International University.
