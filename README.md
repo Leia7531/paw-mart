@@ -1,61 +1,98 @@
-# Paw Mart — Online Pet Shop
+🐾 Paw Mart — Online Pet Shop
 
-Paw Mart is an academic e-commerce web application developed as a senior Computer Science project at Lebanese International University. It was created by **Leia Kanaan** and **Fatima Zrek**, under the supervision of **Dr. Lama Darwish**.
+Paw Mart is a full-stack e-commerce web application developed as a senior Computer Science project at Lebanese International University (LIU).
 
-The platform is designed to help customers browse pet supplies online and place orders. Guests can explore the shop, while registered customers can use shopping features. The project includes an administrative panel for managing catalog information and orders.
+The platform provides an online shopping experience for pet owners, allowing customers to browse pet supplies, manage their shopping carts and wishlists, and place orders.
 
-## Features:
+✨ Features
 
-### Customer-facing website
+Customer Website
+
 - Browse pet products and view product details.
 - Search and filter products by category and pet species.
-- Register and sign in to a customer account.
-- Add products to a shopping cart and wishlist.
+- Customer registration and authentication.
+- Shopping cart and wishlist management.
 - Manage shipping information and place orders.
 - View order history and invoices.
-- Access the Max customer-support chatbot, which uses predefined questions and responses.
+- Interactive customer-support chatbot with predefined questions and responses.
 
-### Administration
-- Filament-based administration panel.
-- Manage products, categories, and species.
-- View customer orders and update order statuses.
+Admin Dashboard
 
-### Technology stack
+- Filament-powered administration panel.
+- Manage products, categories, and pet species.
+- View customer orders and manage order statuses.
 
-- **Backend:** PHP, Laravel 9
-- **Admin panel:** Filament 2
-- **Frontend:** HTML, CSS, Bootstrap, JavaScript
-- **Database:** MySQL
-- **Local development (original environment):** XAMPP and phpMyAdmin
+🛠️ Technologies
 
-### Project context
+Category| Technologies
+Backend| PHP, Laravel 9
+Frontend| HTML, CSS, Bootstrap, JavaScript
+Admin Panel| Filament 2
+Database| MySQL
+Development Environment| XAMPP, phpMyAdmin
 
-This repository contains the source code for an academic project. The original implementation targeted local use in Lebanon and supported cash-on-delivery orders. The code has been preserved for portfolio and educational reference; it has not been freshly installed, tested, or deployed as part of this repository preparation.
+📄 Documentation
 
-### Project Documentation
+The complete project documentation covers the system analysis, requirements, design, implementation, and other project details.
 
-The complete project documentation, including the system analysiss, design, implementation, and project details, is available here:
+📘 "View Project Documentation (PDF)" (docs/Documentation.pdf)
 
-📄 [View / Download Paw Mart Documentation (PDF)](https://github.com/Leia7531/paw-mart/raw/refs/heads/main/docs/Documentation.pdf)
+⚙️ Installation
 
-### Setup notes
+Prerequisites
 
-The project was developed with PHP 8.0 and Laravel 9. The following is a general Laravel setup outline; exact environment requirements may vary depending on the original local configuration.
+- PHP 8.0
+- Composer
+- Node.js and npm
+- MySQL
 
-1. Install a compatible PHP version, Composer, Node.js/npm, and MySQL.
-2. Clone this repository.
-3. Install PHP dependencies with `composer install`.
-4. Copy `.env.example` to `.env` and configure the local database and application settings.
-5. Generate an application key with `php artisan key:generate`.
-6. Create an empty MySQL database and configure its name and credentials in `.env`.
-7. Review the project's migrations before running `php artisan migrate`.
-8. Install frontend dependencies with `npm install`, then build assets with `npm run build`.
-9. Start the local development server with `php artisan serve`.
+Setup
 
-**Important:** No production credentials, real customer records, or original database dump should be committed. The project may require additional configuration to run successfully.
+1. Clone the repository:
+   
+   git clone https://github.com/Leia7531/paw-mart.git
 
-### Contributors
+2. Navigate to the project directory:
+   
+   cd paw-mart
 
+3. Install PHP dependencies:
+   
+   composer install
+
+4. Create your environment file:
+   
+   cp .env.example .env
+
+5. Generate the application key:
+   
+   php artisan key:generate
+
+6. Configure your MySQL database credentials in ".env" and create the database.
+
+7. Review the existing migrations before running:
+   
+   php artisan migrate
+
+8. Install frontend dependencies:
+   
+   npm install
+npm run build
+
+9. Start the Laravel development server:
+   
+   php artisan serve
+
+Note: This repository preserves the original academic project source code. It has not been freshly installed or tested in the current repository environment, so additional configuration may be necessary.
+
+👩‍💻 Contributors
+
+- Leia Kanaan — Backend and Frontend Development
+- Fatima Zrek — Project Collaborator
+
+Senior Project — Lebanese International University (LIU)
+
+Developed as part of the Bachelor of Science in Computer Science program.
 - Leia Kanaan — Backend and Frontend development
 - Fatima Zrek — Project collaborator
 
